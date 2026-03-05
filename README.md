@@ -17,7 +17,9 @@
 
 ✨ 核心亮点 (Key Features)
 算法级魔改 (Algorithm Innovation)：修改了 YOLOv8 的底层源码，在网络特定层嵌入 CoordAtt 机制，精准捕获跨通道的位置与方向信息。
+
 极致轻量化 (Ultra-Lightweight)：权重文件仅 6.1 MB，参数量约 300万，不仅能在高性能显卡上训练，还能在普通轻薄本的 CPU 上实现毫秒级实时推理。
+
 开箱即用的 UI (Ready-to-Use GUI)：配备了专业级的桌面端可视化操作界面，包含状态指示灯、动态反馈等产品级交互体验。
 
  🚀 快速开始 (Quick Start)
@@ -29,7 +31,7 @@ conda activate rice_gui
  2. 克隆项目 & 安装依赖
 
 1. 克隆本项目到本地
-git clone 
+
 
 2. 安装所需依赖库 (推荐使用清华源加速)
 pip install ultralytics PyQt5 opencv-python py-cpuinfo pandas -i [https://pypi.tuna.tsinghua.edu.cn/simple](https://pypi.tuna.tsinghua.edu.cn/simple)
@@ -50,3 +52,4 @@ Rice_Disease_System/
 > ⚠️ 重要提示：** 请勿随意使用 `pip update ultralytics` 更新官方库，本系统依赖当前目录下的 `ultralytics` 文件夹内的魔改代码来解析模型中的 `CoordAtt` 结构。
 
  📸 系统运行
+<img width="1067" height="720" alt="ee232dedd00ced7502fc821bd6710315" src="https://github.com/user-attachments/assets/93f7011f-d054-43b3-8de1-1a491705a1c0" />
